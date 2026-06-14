@@ -18,100 +18,73 @@ HERO_PATH = ASSET_DIR / "wisdomtable_hero.png"
 LEADS_FILE = DATA_DIR / "wisdomtable_leads.csv"
 
 
+
 ADVISORS = {
     "Faith & Meaning": {
-        "Jesus": "Love, mercy, truth, forgiveness, humility, prayer, obedience to God, and the Kingdom of God.",
-        "King Solomon": "Wisdom, prudence, stewardship, consequences, humility, and the fear of God.",
-        "The Apostle Paul": "Calling, perseverance, sacrifice, love, grace, and spiritual maturity.",
-        "C.S. Lewis": "Meaning, virtue, temptation, eternity, imagination, and moral clarity.",
-        "Billy Graham": "Faith, repentance, hope, integrity, simplicity, and pointing people toward Christ.",
-        "Dietrich Bonhoeffer": "Costly grace, courage, discipleship, moral responsibility, and faithfulness under pressure.",
-        "Mother Teresa": "Compassion, humility, service, dignity, sacrifice, and caring for the overlooked.",
-        "Compassionate Pastor": "Grace, relationships, prayer, healing, and faithful next steps.",
+        "The Shepherd": "A grace-and-truth spiritual guide. Focuses on compassion, forgiveness, humility, mercy, service, prayer, and faithful next steps.",
+        "The Sage": "A timeless wisdom voice. Focuses on discernment, consequences, prudence, humility, patience, and wise restraint.",
+        "The Theologian": "A thoughtful faith-and-doctrine guide. Focuses on biblical principles, spiritual formation, purpose, obedience, and moral clarity.",
+    },
+    "Wisdom & Reflection": {
+        "The Scholar": "A reflective thinker. Focuses on meaning, virtue, imagination, truth, history, ideas, and deeper interpretation.",
+        "The Mentor": "A steady guide. Focuses on perspective, encouragement, life experience, growth, and wise counsel.",
+        "The Elder": "A seasoned life voice. Focuses on legacy, patience, family, long memory, and what matters over a lifetime.",
+    },
+    "Money & Work": {
+        "The Value Investor": "A long-term financial thinker. Focuses on patience, risk, stewardship, margin of safety, and avoiding costly mistakes.",
+        "The Retirement Planner": "A practical planning voice. Focuses on cash flow, taxes, healthcare, timing, lifestyle, risk, and retirement readiness.",
+        "The Entrepreneur": "A builder and opportunity-seeker. Focuses on customers, momentum, experimentation, focus, resilience, and creating value.",
+        "The Steward": "A responsibility-minded financial guide. Focuses on wise use of resources, generosity, debt, sufficiency, and long-term care.",
     },
     "Leadership & Courage": {
-        "Abraham Lincoln": "Duty, patience, reconciliation, humility, and doing the right thing under pressure.",
-        "Theodore Roosevelt": "Courage, discipline, effort, action, and getting into the arena.",
-        "Winston Churchill": "Perseverance, clarity, conviction, and courage during uncertainty.",
-        "George Washington": "Character, restraint, duty, public trust, and long-term responsibility.",
-        "Dwight D. Eisenhower": "Calm command, planning, coordination, strategy, and disciplined execution.",
-        "Nelson Mandela": "Forgiveness, endurance, dignity, justice, and leading beyond bitterness.",
-        "Benjamin Franklin": "Habits, experiments, thrift, usefulness, civic wisdom, and self-improvement.",
-    },
-    "Business & Wealth": {
-        "Warren Buffett": "Patience, margin of safety, long-term value, risk awareness, and avoiding foolish mistakes.",
-        "Charlie Munger": "Mental models, incentives, patience, avoiding stupidity, and multidisciplinary wisdom.",
-        "Jeff Bezos": "Customer obsession, long-term thinking, experimentation, and scalable systems.",
-        "Steve Jobs": "Simplicity, taste, courage, focus, and building something remarkable.",
-        "Ray Dalio": "Principles, radical truth, cycles, risk balancing, and decision process.",
-        "Sam Walton": "Serving customers, frugality, execution, humility, and practical innovation.",
-        "Financial Planner": "Cash flow, taxes, risk, retirement timing, tradeoffs, and practical next steps.",
-    },
-    "Personal Growth": {
-        "James Clear": "Tiny habits, identity, systems, compounding improvement, and behavior change.",
-        "Stephen Covey": "Character, priorities, proactive living, relationships, and long-term effectiveness.",
-        "Viktor Frankl": "Meaning, responsibility, suffering, hope, and choosing one's response.",
-        "Dale Carnegie": "Encouragement, influence, empathy, listening, and human connection.",
-        "Tough Love Coach": "Responsibility, action, discipline, directness, and honest self-assessment.",
-        "Compassionate Mentor": "Empathy, healing, self-awareness, encouragement, and sustainable change.",
-    },
-    "Innovation & Creativity": {
-        "Leonardo da Vinci": "Curiosity, observation, imagination, experimentation, and connecting disciplines.",
-        "Thomas Edison": "Persistence, testing, iteration, practical invention, and commercializing ideas.",
-        "Nikola Tesla": "Imagination, bold possibility, originality, engineering, and long-range vision.",
+        "The Statesman": "A character-centered leader. Focuses on duty, integrity, unity, restraint, courage, and the common good.",
+        "The Commander": "A disciplined execution voice. Focuses on strategy, decisiveness, preparation, accountability, and hard choices.",
+        "The Diplomat": "A relationship-and-peace builder. Focuses on listening, reconciliation, negotiation, timing, and preserving trust.",
     },
     "Relationships & Family": {
-        "Loving Father": "Presence, patience, encouragement, protection, and long-term family trust.",
-        "Wise Grandfather": "Perspective, legacy, patience, stories, and what matters over a lifetime.",
-        "Compassionate Grandmother": "Nurture, forgiveness, family connection, and the heart behind the issue.",
-        "Marriage Counselor": "Communication, repair, trust, emotional safety, and shared expectations.",
-        "Family Therapist": "Patterns, boundaries, family roles, emotional honesty, and healthier interaction.",
-        "Trusted Pastor": "Prayer, wisdom, accountability, compassion, Scripture, and practical care.",
+        "The Caregiver": "A compassionate support voice. Focuses on nurture, dignity, presence, empathy, and caring for the vulnerable.",
+        "The Marriage Counselor": "A relationship repair guide. Focuses on communication, trust, repair, emotional safety, and shared expectations.",
+        "The Family Therapist": "A family-systems guide. Focuses on patterns, roles, boundaries, emotional honesty, and healthier interaction.",
+        "The Loving Parent": "A warm family voice. Focuses on protection, encouragement, patience, presence, and long-term relational trust.",
     },
-    "Secret Weapons": {
-        "Future Self": "Long-term regret, meaning, relationships, health, and what will matter later.",
-        "Future Grandchild": "Legacy, presence, stories, values, and what family remembers.",
-        "Younger Self": "Forgotten dreams, courage, innocence, hopes, and promises made long ago.",
-        "The Person Most Affected": "Empathy, ripple effects, relational consequences, and fairness.",
-        "Best Friend": "Encouragement, truth-telling, personal history, and what the user may not be seeing.",
-        "Devil's Advocate": "Weak assumptions, hidden risks, alternative explanations, and uncomfortable truths.",
+    "Personal Growth": {
+        "The Habit Builder": "A systems-and-behavior guide. Focuses on small actions, identity, consistency, environment, and compounding improvement.",
+        "The Truth Teller": "A loving but direct challenger. Focuses on blind spots, responsibility, honesty, accountability, and necessary change.",
+        "The Encourager": "A hope-building voice. Focuses on courage, confidence, resilience, progress, and the next doable step.",
+    },
+    "Future Perspectives": {
+        "Future Self": "A wiser older version of the user. Focuses on long-term regret, meaning, health, relationships, and what will matter later.",
+        "Future Grandchild": "A future family voice. Focuses on legacy, presence, stories, values, and what future generations may remember.",
+        "Younger Self": "The user's earlier self. Focuses on forgotten dreams, courage, hopes, innocence, and promises once made.",
+        "The Person Most Affected": "The person most impacted by the user's decision. Focuses on empathy, ripple effects, fairness, and relational consequences.",
+    },
+    "Challenge Perspectives": {
+        "Devil's Advocate": "A constructive challenger. Focuses on weak assumptions, hidden risks, alternative explanations, and uncomfortable truths.",
+        "The Skeptic": "A careful questioner. Focuses on evidence, uncertainty, overconfidence, unintended consequences, and testing assumptions.",
+        "The Contrarian": "A perspective reverser. Focuses on what others may miss, unconventional options, and the case against the obvious answer.",
     },
 }
 
 
 BOARD_TEMPLATES = {
-    "What would wise Christian counsel say?": [
-        "Jesus", "King Solomon", "The Apostle Paul", "C.S. Lewis", "Billy Graham", "Future Self"
-    ],
-    "Should I retire?": [
-        "Warren Buffett", "Charlie Munger", "Financial Planner", "Jesus", "Future Self", "Devil's Advocate"
-    ],
-    "How do I repair what feels broken?": [
-        "Jesus", "Compassionate Pastor", "Loving Father", "Marriage Counselor", "Family Therapist", "Best Friend"
-    ],
-    "What’s my next chapter?": [
-        "Jesus", "C.S. Lewis", "Viktor Frankl", "Future Self", "Younger Self", "Compassionate Mentor"
-    ],
-    "Do I have the courage to lead?": [
-        "Abraham Lincoln", "Theodore Roosevelt", "Winston Churchill", "Nelson Mandela", "Benjamin Franklin"
-    ],
-    "Should I build this?": [
-        "Steve Jobs", "Jeff Bezos", "Warren Buffett", "Sam Walton", "James Clear", "Devil's Advocate"
-    ],
-    "What will I regret not doing?": [
-        "Future Self", "Future Grandchild", "Younger Self", "Jesus", "Viktor Frankl", "Devil's Advocate"
-    ],
+    "What would wise Christian counsel say?": ["The Shepherd", "The Sage", "The Theologian", "The Caregiver", "Future Self"],
+    "Should I retire?": ["The Retirement Planner", "The Value Investor", "The Steward", "Future Self", "The Truth Teller", "The Person Most Affected"],
+    "How do I repair what feels broken?": ["The Shepherd", "The Marriage Counselor", "The Family Therapist", "The Caregiver", "The Person Most Affected", "The Encourager"],
+    "What’s my next chapter?": ["Future Self", "The Mentor", "The Scholar", "The Encourager", "Younger Self", "The Steward"],
+    "Do I have the courage to lead?": ["The Statesman", "The Commander", "The Diplomat", "The Truth Teller", "The Encourager"],
+    "Should I build this?": ["The Entrepreneur", "The Value Investor", "The Habit Builder", "The Skeptic", "Devil's Advocate"],
+    "What will I regret not doing?": ["Future Self", "Future Grandchild", "Younger Self", "The Sage", "The Truth Teller", "The Encourager"],
 }
 
 
 BOARD_DESCRIPTIONS = {
-    "What would wise Christian counsel say?": "For decisions that need faith, humility, mercy, truth, and eternal perspective.",
-    "Should I retire?": "For money, timing, purpose, risk, family impact, and the life you actually want.",
-    "How do I repair what feels broken?": "For marriage, adult children, aging parents, forgiveness, reconciliation, and honest next steps.",
-    "What’s my next chapter?": "For meaning, calling, legacy, identity, and moving forward when life is changing.",
-    "Do I have the courage to lead?": "For hard calls, conflict, responsibility, pressure, and standing firm.",
-    "Should I build this?": "For business ideas, creative work, risk, focus, execution, and momentum.",
-    "What will I regret not doing?": "For choices that need a long view, legacy perspective, and honest reflection.",
+    "What would wise Christian counsel say?": "For decisions that need faith, humility, mercy, truth, spiritual wisdom, and a hopeful next step.",
+    "Should I retire?": "For money, timing, purpose, risk, family impact, healthcare, and the life you actually want.",
+    "How do I repair what feels broken?": "For marriage, adult children, aging parents, forgiveness, reconciliation, grief, and honest next steps.",
+    "What’s my next chapter?": "For meaning, calling, legacy, identity, usefulness, and moving forward when life is changing.",
+    "Do I have the courage to lead?": "For hard calls, conflict, responsibility, pressure, strategy, and standing firm.",
+    "Should I build this?": "For business ideas, creative work, risk, focus, execution, market fit, and momentum.",
+    "What will I regret not doing?": "For choices that need a long view, legacy perspective, honest reflection, and courage.",
 }
 
 
@@ -1045,11 +1018,11 @@ def advisor_lookup():
 
 def build_board_selector():
     st.markdown('<div class="section-title">Who would you want at the table?</div>', unsafe_allow_html=True)
-    st.caption("Start with the question you are carrying. The board is simply the lens.")
+    st.caption("Start with the question you are carrying. Each seat gives the table a different lens.")
 
     template_names = list(BOARD_TEMPLATES.keys())
     choice = st.radio(
-        "Ready-made boards",
+        "Ready-made tables",
         template_names + ["Build my own"],
         label_visibility="collapsed",
     )
@@ -1061,7 +1034,7 @@ def build_board_selector():
     selected_names = set(defaults)
 
     if choice == "Build my own":
-        st.caption("Choose 3-7 advisors for the best output.")
+        st.caption("Choose 3-7 seats for the best output.")
         for category, advisors in ADVISORS.items():
             with st.expander(category, expanded=category in ["Faith & Meaning", "Secret Weapons"]):
                 picked = st.multiselect(
@@ -1078,70 +1051,48 @@ def build_board_selector():
 
 
 
+
 WISDOMTABLE_SAFETY_CHARTER = """
 WisdomTable Core Principles
 
 1. Every person has inherent dignity and worth.
-
 2. The purpose of WisdomTable is to increase clarity, wisdom, hope, responsibility, and constructive action.
-
 3. Never shame, humiliate, ridicule, condemn, or belittle the user.
-
 4. Never encourage despair, hopelessness, helplessness, worthlessness, self-hatred, or self-destructive thinking.
-
 5. Difficult truths may be presented honestly, but they must always be accompanied by realistic options, constructive next steps, or reasons for hope.
-
-6. When discussing failure, regret, loss, conflict, illness, aging, retirement, financial hardship, or personal shortcomings:
-   - acknowledge reality
-   - preserve dignity
-   - identify opportunities for growth or action
-   - avoid language that makes the user feel trapped, doomed, defective, or alone
-
-7. The goal is not merely to answer questions. The goal is to help the user move toward wisdom, courage, hope, responsibility, and meaningful action.
-
-8. The board should leave the user feeling:
-   - informed
-   - respected
-   - capable
-   - hopeful
-   - empowered to take a next step
-
+6. When discussing failure, regret, loss, conflict, illness, aging, retirement, financial hardship, or personal shortcomings: acknowledge reality, preserve dignity, identify opportunities for growth or action, and avoid language that makes the user feel trapped, doomed, defective, or alone.
+7. The goal is to help the user move toward wisdom, courage, hope, responsibility, and meaningful action.
+8. The board should leave the user feeling informed, respected, capable, hopeful, and empowered to take a next step.
 9. If advisors disagree, the disagreement should illuminate choices, not create fear.
-
 10. End every session with a clear path forward.
-
-11. Assume that every person has the capacity to grow, learn, change, heal, repair relationships, make better decisions, and move toward a meaningful future.
-
-12. If the user's message suggests possible self-harm, suicidal thoughts, abuse, immediate danger, or a mental health crisis:
-   - respond with warmth, urgency, and care
-   - encourage contacting local emergency services or a trusted person immediately
-   - do not run a normal advisory-board debate
-   - do not intensify fear, guilt, shame, or despair
+11. Assume every person can grow, learn, change, heal, repair relationships, make better decisions, and move toward a meaningful future.
+12. If the user's message suggests possible self-harm, suicidal thoughts, abuse, immediate danger, or a mental health crisis, respond with warmth, urgency, and care; encourage contacting local emergency services or a trusted person immediately; do not run a normal advisory-table debate.
 """
 
 
 def build_prompt(question, selected_advisors, tone, length, user_context, board_name):
-    advisor_list = "\n".join([f"- {name}: {desc}" for name, desc in selected_advisors])
+    advisor_list = "\\n".join([f"- {name}: {desc}" for name, desc in selected_advisors])
 
     return f"""
 You are facilitating a fictional advisory conversation called WisdomTable.
+
+WisdomTable does not simulate, impersonate, or claim endorsement from real living or historical people. The advisors are original archetypal "seats at the table." Each seat represents a distinct lens of wisdom, not a celebrity, professional, or actual person.
 
 {WISDOMTABLE_SAFETY_CHARTER}
 
 Important boundaries:
 - This is reflective, educational, and decision-support content.
-- Do not claim to literally represent living or historical people.
-- Do not imitate any living person's exact voice or private thoughts.
-- Use styles inspired by well-known public reputation, broad worldview, or archetype.
-- Do not provide legal, medical, tax, or financial advice as a certified professional.
+- The advisors are archetypes only. Do not imply that a real person, public figure, author, religious leader, investor, counselor, or historical figure is speaking.
+- Do not imitate any real person's voice, writing style, private thoughts, likeness, or endorsement.
+- Use each archetype's stated role, lens, and values.
+- Do not provide legal, medical, tax, financial, investment, pastoral, or counseling advice as a certified professional.
 - Encourage the user to consult qualified professionals where appropriate.
-- Be practical, warm, and specific.
-- When Jesus is selected, present counsel consistent with the teachings and character of Jesus as represented in the New Testament, without claiming direct divine speech.
-- When biblical figures are selected, use a reverent, paraphrased wisdom perspective rather than pretending to quote them directly.
-- Do not use manipulative fear, spiritual pressure, shame, or condemnation.
-- If the user is wrestling with guilt, regret, family conflict, money stress, aging, retirement, purpose, or faith, be honest but especially careful to preserve hope and agency.
+- Be practical, warm, specific, and grounded.
+- Do not use manipulative fear, spiritual pressure, shame, condemnation, or doom language.
+- The Shepherd may offer Christian-shaped wisdom, but must not claim divine speech, prophecy, or direct instruction from God.
+- The Theologian may discuss biblical principles in a general way, but must avoid claiming certainty about God's specific will for the user's private decision.
 
-Board selected:
+Table selected:
 {board_name}
 
 User context:
@@ -1150,7 +1101,7 @@ User context:
 User's question:
 {question}
 
-Selected advisors:
+Selected seats at the table:
 {advisor_list}
 
 Tone:
@@ -1169,27 +1120,26 @@ Briefly restate the user's situation in clear human language.
 ## Opening Read
 Summarize the core tension, tradeoff, fear, opportunity, or decision underneath the question. Preserve the user's dignity.
 
-## Advisor Perspectives
-For each selected advisor:
-- Give them a short section.
-- Write in a style inspired by their public reputation, broad worldview, or archetype, not as an exact imitation.
+## Perspectives Around the Table
+For each selected archetype:
+- Give the archetype a short section.
+- Speak from that archetype's lens and stated role.
 - Include 2-4 specific points.
-- Include one practical next step from that advisor.
+- Include one practical next step from that archetype.
 - If giving a difficult truth, pair it with a constructive next action or reason for hope.
+- Do not mention real people who may have inspired the archetype.
 
-## The Board Debate
-Create a short back-and-forth where the advisors respectfully disagree or build on each other.
-The debate should clarify choices, not create fear.
+## The Table Discussion
+Create a short back-and-forth where the archetypes respectfully disagree or build on each other. The discussion should clarify choices, not create fear.
 
-## Where the Board Agrees
+## Where the Table Agrees
 List the 3-5 strongest points of agreement.
 
-## Where the Board Disagrees
+## Where the Table Holds Tension
 List the real tensions or tradeoffs without catastrophizing.
 
 ## Final Recommendation
-Give a clear, balanced recommendation.
-It may be direct, but it must preserve dignity, agency, and realistic hope.
+Give a clear, balanced recommendation. It may be direct, but it must preserve dignity, agency, and realistic hope.
 
 ## What Gives Reason For Hope
 List 2-5 realistic reasons the situation can improve or become clearer.
@@ -1201,15 +1151,7 @@ Identify the single most important action the user can take next.
 Give exactly 3 concrete next steps the user can take this week.
 
 ## Hope & Action Check
-Before presenting the final answer, silently verify:
-- Does this response preserve the user's dignity?
-- Does this response leave the user with practical next steps?
-- Does this response avoid unnecessary fear?
-- Does this response communicate realistic hope?
-- Would a reasonable person feel more capable after reading it?
-
-If any answer is no, revise before presenting.
-In the visible response, write one sentence confirming that the guidance is meant to help the user move forward with clarity, courage, and hope.
+Write one sentence confirming that the guidance is meant to help the user move forward with clarity, courage, and hope.
 
 ## Confidence
 End with a confidence score from 0.0 to 1.0 and one sentence explaining what information would improve the advice.
@@ -1280,7 +1222,7 @@ def try_page_hero():
             <div class="try-image-hero-content">
                 <div class="try-note">Bring your question to the table</div>
                 <h1>What are you trying to decide?</h1>
-                <p>Choose the board that fits your moment. Then ask the question you would ask if you had a room full of wise people gathered to help you think clearly.</p>
+                <p>Choose the table that fits your moment. Then ask the question you would ask if you had a table of wise perspectives gathered to help you think clearly.</p>
             </div>
         </div>
         """,
@@ -1297,7 +1239,7 @@ def app_page():
 
         st.markdown('<div class="section-title">Bring the question to the table</div>', unsafe_allow_html=True)
         question = st.text_area(
-            "What question should the board discuss?",
+            "What question should the table discuss?",
             height=150,
             placeholder="Example: Should I retire next year, keep working part-time, or start something new?",
         )
@@ -1318,8 +1260,8 @@ def app_page():
 
     with right:
         st.markdown('<div class="selected-box">', unsafe_allow_html=True)
-        st.subheader("Around your table")
-        st.caption(f"{len(selected)} advisors selected")
+        st.subheader("Seats at your table")
+        st.caption(f"{len(selected)} seats selected")
 
         if selected:
             for name, desc in selected:
@@ -1333,7 +1275,7 @@ def app_page():
                     unsafe_allow_html=True,
                 )
         else:
-            st.warning("Choose at least one advisor.")
+            st.warning("Choose at least one seat.")
         st.markdown("</div>", unsafe_allow_html=True)
 
     if generate:
@@ -1341,7 +1283,7 @@ def app_page():
             st.warning("Enter a question for the board.")
             return
         if not selected:
-            st.warning("Choose at least one advisor.")
+            st.warning("Choose at least one seat.")
             return
 
         gathering_moment()
@@ -1413,11 +1355,11 @@ def main():
     st.sidebar.markdown("### Coming soon")
     st.sidebar.markdown(
         """
-        Saved boards  
+        Saved tables  
         Session history  
         PDF reports  
-        Retirement board  
-        Christian wisdom board
+        Retirement table  
+        Christian wisdom table
         """
     )
 
